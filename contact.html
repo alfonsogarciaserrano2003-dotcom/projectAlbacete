@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact - Discover Albacete</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+
+    <header>
+        <a class="logo" href="index.html">ALBACETE</a>
+        <nav>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="history.html">History</a></li>
+                <li><a href="sightseeing.html">Sightseeing</a></li>
+                <li><a href="services.html">Services</a></li>
+                <li><a href="events.html">Events</a></li>
+                <li><a href="contact.html" class="active">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <div class="container">
+
+        <main>
+            <img class="banner" src="images/tourist-office.jpg" alt="The Plaza del Altozano, near the tourist office">
+
+            <h1>Contact</h1>
+            <p>Do you need a map or some advice? Visit the tourist office or send us a message.</p>
+
+            <section>
+                <h2>Tourist office</h2>
+                <div class="row">
+                    <article class="card">
+                        <h3>Municipal Tourist Office</h3>
+                        <p>Calle Tinte, 2, 02071 Albacete</p>
+                        <p>Phone: <a href="tel:+34967580522">+34 967 580 522</a></p>
+                    </article>
+                    <article class="card">
+                        <h3>Before you visit</h3>
+                        <p>Opening hours change during the year and during the Feria, so please call first.</p>
+                    </article>
+                </div>
+            </section>
+
+            <section>
+                <h2>Where to find places</h2>
+                <table>
+                    <tr><th>Place</th><th>Address</th></tr>
+                    <tr><td>Tourist office</td><td>Calle Tinte, 2</td></tr>
+                    <tr><td>Museum of Cutlery</td><td>Plaza de la Catedral (Casa del Hortelano)</td></tr>
+                    <tr><td>Fairground</td><td>Paseo de la Feria</td></tr>
+                </table>
+            </section>
+
+            <section>
+                <h2>Send us a message</h2>
+                <form id="contact-form">
+                    <label for="name">Name</label>
+                    <input type="text" id="name" placeholder="Your name">
+
+                    <label for="email">Email</label>
+                    <input type="text" id="email" placeholder="you@example.com">
+
+                    <label for="topic">Topic</label>
+                    <select id="topic">
+                        <option>Sightseeing</option>
+                        <option>Accommodation</option>
+                        <option>Events</option>
+                    </select>
+
+                    <label for="message">Message</label>
+                    <textarea id="message" rows="5" placeholder="Write your question here..."></textarea>
+
+                    <button type="submit">Send</button>
+                </form>
+                <p id="form-message"></p>
+            </section>
+        </main>
+
+        <aside>
+            <h2>Emergency numbers</h2>
+            <ul>
+                <li><strong>General emergency:</strong> 112</li>
+                <li><strong>National police:</strong> 091</li>
+                <li><strong>Local police:</strong> 092</li>
+            </ul>
+        </aside>
+
+    </div>
+
+    <footer>
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="history.html">History</a>
+            <a href="sightseeing.html">Sightseeing</a>
+            <a href="services.html">Services</a>
+            <a href="events.html">Events</a>
+            <a href="contact.html">Contact</a>
+        </nav>
+        <p>&copy; 2026 Discover Albacete - Class project</p>
+    </footer>
+
+</body>
+</html>

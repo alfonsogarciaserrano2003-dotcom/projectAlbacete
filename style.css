@@ -1,0 +1,277 @@
+
+html {
+    font-size: 1.6vw;
+}
+
+* {
+    box-sizing: border-box;  /* to avoid overflow */
+}
+
+body {
+    margin: 0;                
+    padding-top: 4.5rem;         
+    font-family: Arial, sans-serif;  
+    line-height: 1.6;          
+    color: #333;              
+    background-color: #f7f7f7; 
+}
+
+h1, h2, h3 {
+    line-height: 1.2;         
+}
+
+h2 {
+    color: #d9bd1e;                   
+    border-bottom: 2px solid #d9bd1e;  
+    padding-bottom: 0.3rem;               
+}
+
+
+img {
+    max-width: 100%;     /* inside its container */
+    height: auto;            
+}
+
+
+header {
+    position: fixed;          
+    top: 0;             
+    left: 0;                
+    width: 100%;             
+    height: 4.5rem;            
+    background-color: #d9bd1e;
+    padding: 0 1.25rem;          /* 0 top/bottom, 1.25rem left/right: keeps text off the edges */
+
+    display: flex;           
+    justify-content: space-between;  /* logo on the left, menu on the right */
+    align-items: center;      /* centres both of them vertically */
+}
+
+.logo {
+    color: white;
+    font-size: 1.5rem;
+    font-weight: bold;
+    text-decoration: none;    /* removes the underline from the link */
+}
+
+
+nav ul {
+    display: flex;           
+    gap: 0.9rem;           
+    list-style: none;      /* removes the bullet points */
+    margin: 0;                
+    padding: 0;            
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+nav a:hover,                 
+nav a.active {               
+    text-decoration: underline;
+}
+
+
+/*  Main layout: two columns */
+
+.container {
+    display: flex;            /* FLEXBOX: puts <main> and <aside> side by side */
+    gap: 1.25rem;                /* space between the two columns */
+    padding: 1.25rem;            /* space around the content */
+}
+
+main {
+    flex: 3;                  /* main takes 3 parts of the free space... */
+}
+
+aside {
+    flex: 1;                  /* and aside takes 1 part (so 75% / 25%) */
+    align-self: flex-start;  
+    background-color: white;
+    border: 1px solid #d9bd1e;
+    padding: 0.9rem;
+}
+
+aside h2 {
+    font-size: 1.25rem;       
+}
+
+aside ul {
+    padding-left: 1.25rem;
+}
+
+
+/* a row of boxes */
+
+.row {
+    display: flex;            
+    gap: 0.9rem;         /* space between the cards, horizontally and vertically */
+}
+
+.card {
+    flex: 1;               /* every card grows to share the space equally */   
+    background-color: white;
+    border: 1px solid #d9bd1e;
+    padding: 0.9375rem;
+}
+
+.card h3 {
+    margin-top: 0.7rem;    /* space between the image and the title */
+}
+
+.card img {
+    width: 100%;             
+    height: 9.3rem;       
+    object-fit: cover;  
+    object-position: top;     
+}
+
+
+/* big images */
+
+.banner,
+.wide {
+    width: 100%;
+    height: 18rem;
+    object-fit: cover; 
+    border: 1px solid #d9bd1e;
+}
+
+
+/* tables */
+
+table {
+    width: 100%;
+    border-collapse: collapse;  /* joins the borders of neighbour cells into one line */
+    background-color: white;
+}
+
+th, td {
+    border: 1px solid #d9bd1e;
+    padding: 0.5rem;             /* space inside each cell */
+    text-align: center;
+}
+
+th {
+    background-color: #d9bd1e; 
+    color: white;
+}
+
+
+/* form and buttons */
+
+label {
+    display: block;        /* each label goes on its own line, above its field */
+    margin-top: 0.6rem;
+    font-weight: bold;
+}
+
+input,
+select,
+textarea {
+    width: 100%;              
+    padding: 0.5rem;
+    border: 1px solid #999;
+    font-family: inherit;     
+    font-size: inherit;       
+                              
+}
+
+button {
+    margin-top: 0.9rem;
+    padding: 0.6rem 1.25rem;
+    background-color: #d9bd1e;
+    color: white;
+    border: none;
+    font-size: inherit;      
+    cursor: pointer;         
+}
+
+button:hover {
+    background-color: #a83f14;  /* darker orange when the mouse is over it */
+}
+
+
+/* messages writen by javascript */
+
+.error {
+    color: #b00020;     
+    font-weight: bold;
+}
+
+.success {
+    color: #1b7a2f;      
+    font-weight: bold;
+}
+
+
+/* footer */
+
+footer {
+    background-color: #333;
+    color: white;
+    text-align: center;     
+    padding: 1.25rem;
+}
+
+footer nav a {
+    margin: 0 0.5rem; 
+    color: white;         
+}
+
+/*media*/
+
+@media (max-width: 768px) {
+
+    
+    html {
+        font-size: 16px;
+    }
+
+    
+    body {
+        padding-top: 0;
+    }
+
+    header {
+        position: sticky;
+        height: auto;
+        flex-direction: column;
+        gap: 0.5rem;
+        padding: 0.75rem 1rem;
+        z-index: 100;
+    }
+
+    nav ul {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 0.5rem 0.9rem;
+    }
+
+   
+    .container {
+        flex-direction: column;
+    }
+
+    aside {
+        align-self: stretch;
+    }
+
+    .row {
+        flex-direction: column;
+    }
+
+    
+    .banner,
+    .wide {
+        height: 12rem;
+    }
+
+    table {
+        display: block;
+        overflow-x: auto;
+    }
+}
